@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: xzy
+  annotations:
+    github.com/project-slug: djanicko-test-org/xzy
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/createdAt: 1/16/2026, 12:33:01 PM
+    custom.io/other: value
+    backstage.io/template-version: 0.0.1
+  labels:
+    other: test-label
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:default/rhdh-team
+  scaffoldedFrom: template:default/create-react-app-template-with-timestamp-entityref
